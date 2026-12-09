@@ -1,20 +1,20 @@
 {
-  "name": "pint_xarray",
-  "package": "pint-xarray",
-  "version": "1.0.0",
-  "title": "مكتبة pint_xarray — مكتبة pint_xarray للغة APL للغة APL",
-  "description": "مكتبة pint_xarray للغة APL. كلمات عربية للغة APL تلف حزمة pint_xarray.",
-  "entry": "pint_xarray_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pint-xarray"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pint_xarray"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pint_xarray"
+ "name": "pint_xarray",
+ "package": "pint-xarray",
+ "version": "1.0.0",
+ "title": "مكتبة pint_xarray للغة APL",
+ "description": "مكتبة pint_xarray للغة APL. كلمات عربية للغة APL تلف حزمة pint_xarray.",
+ "entry": "pint_xarray_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pint-xarray"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pint_xarray"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pint_xarray"
 }
