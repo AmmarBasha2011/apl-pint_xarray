@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pint_xarray للغة APL
 
 مكتبة pint_xarray للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pint_xarray`.
